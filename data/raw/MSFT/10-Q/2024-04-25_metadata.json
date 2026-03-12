@@ -1,0 +1,10 @@
+{
+  "ticker": "MSFT",
+  "cik": "0000789019",
+  "form": "10-Q",
+  "filing_date": "2024-04-25",
+  "accession_number": "0000950170-24-048288",
+  "primary_document": "msft-20240331.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024048288/msft-20240331.htm",
+  "local_path": "data\\raw\\MSFT\\10-Q\\2024-04-25.htm"
+}

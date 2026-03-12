@@ -1,0 +1,11 @@
+# Core
+python-dotenv
+loguru
+
+# Google Gemini
+google-generativeai==0.8.3
+langchain-google-genai
+langchain-core
+
+# Test the connection
+requests

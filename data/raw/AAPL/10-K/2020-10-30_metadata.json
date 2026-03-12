@@ -1,0 +1,10 @@
+{
+  "ticker": "AAPL",
+  "cik": "0000320193",
+  "form": "10-K",
+  "filing_date": "2020-10-30",
+  "accession_number": "0000320193-20-000096",
+  "primary_document": "aapl-20200926.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+  "local_path": "data\\raw\\AAPL\\10-K\\2020-10-30.htm"
+}
